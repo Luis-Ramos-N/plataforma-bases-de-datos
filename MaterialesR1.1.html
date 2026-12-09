@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materiales - 1.1. Las Redes Afectan nuestras vidas</title>
+    <link rel="stylesheet" href="../css/CSS/personalizacion.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="header-text">
+                <h1>Plataforma de temas</h1>
+                <p>Módulo de Redes - Tema 1.1</p>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Navegación del tema">
+        <span>Redes</span>
+        <a href="../cursos.html">Cursos</a>
+        <a href="TemasRedes.html">Temas</a>
+        <a href="#" style="background-color: var(--azul-oscuro);">Materiales: 1.1</a>
+    </nav>
+
+    <main class="contenedor-material">
+        <div class="contenedor-titulo">
+            <h2 class="titulo-seccion">Materiales de Estudio — Tema 1.1: Las Redes Afectan nuestras vidas</h2>
+        </div>
+
+        <article class="tarjeta-material">
+            <div class="barra-estado-tema">
+                <span id="badge-estado" class="badge-estado">Estado: Pendiente</span>
+                <button type="button" id="btn-marcar-completado" class="btn-accion">Marcar tema como completado</button>
+            </div>
+
+            <section class="seccion-contenido">
+                <h3>Información del Tema y Conceptos Clave</h3>
+                <p>Las tecnologías de red han transformado radicalmente la forma en que interactuamos, trabajamos, aprendemos y nos entretenemos a nivel global.</p>
+
+                <p><strong>1. Impacto en el Ámbito Educativo y Laboral:</strong></p>
+                <ul class="lista-conceptos">
+                    <li><strong>Trabajo Remoto:</strong> Videoconferencias y colaboración en tiempo real desde cualquier lugar.</li>
+                    <li><strong>Educación Virtual:</strong> Plataformas LMS y recursos académicos accesibles universalmente.</li>
+                </ul>
+
+                <p><strong>2. Tendencias Modernas:</strong><br>
+                La alta velocidad (5G, fibra óptica) impulsa ciudades inteligentes y el Internet de las Cosas (IoT).</p>
+            </section>
+
+            <section class="seccion-contenido">
+                <h3>Video de Apoyo</h3>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/Xq4yvK13S2I" title="Las Redes Afectan Nuestras Vidas" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <section class="quiz-rapido" aria-labelledby="titulo-quiz">
+                <h3 id="titulo-quiz">Comprobación Rápida del Tema 1.1</h3>
+                <form id="form-quiz-r1-1">
+                    <fieldset class="pregunta-quiz">
+                        <legend>1. ¿Cómo benefician las redes al ámbito educativo y laboral?</legend>
+                        <label><input type="radio" name="p1" value="correcta"> Facilitando plataformas LMS, educación virtual y trabajo remoto.</label>
+                        <label><input type="radio" name="p1" value="incorrecta"> Impidiendo la comunicación en tiempo real.</label>
+                    </fieldset>
+
+                    <fieldset class="pregunta-quiz">
+                        <legend>2. ¿Qué impulso generan tecnologías como 5G y fibra óptica?</legend>
+                        <label><input type="radio" name="p2" value="incorrecta"> Solo almacenamiento magnético local.</label>
+                        <label><input type="radio" name="p2" value="correcta"> Ciudades inteligentes e Internet de las Cosas (IoT).</label>
+                    </fieldset>
+
+                    <button type="submit" class="btn-accion">Evaluar respuestas</button>
+                </form>
+                <p id="resultado-quiz" class="resultado-quiz" aria-live="polite"></p>
+            </section>
+        </article>
+
+        <p class="pie-volver"><a href="TemasRedes.html" class="enlace-volver">← Volver a Temas</a></p>
+    </main>
+
+    <script src="JS/material-r1-1.js"></script>
+</body>
+</html>
